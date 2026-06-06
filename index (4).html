@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RehanSchool.net - AI-Enabled Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center text-white font-bold text-3xl">R</div>
+                <div>
+                    <span class="text-3xl font-bold text-gray-900">RehanSchool</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#" onclick="navigateTo('home')" class="nav-link text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#" onclick="navigateTo('curriculum')" class="nav-link text-gray-700 hover:text-blue-600">Curriculum</a>
+                <a href="#" onclick="navigateTo('facilitators')" class="nav-link text-gray-700 hover:text-blue-600">Facilitators</a>
+                <a href="#" onclick="navigateTo('contact')" class="nav-link text-gray-700 hover:text-blue-600">Contact</a>
+            </div>
+            
+            <button onclick="showEnrollModal()" 
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-2xl text-sm font-semibold">
+                Enroll Now
+            </button>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home-section" class="section">
+        <!-- Hero -->
+        <div class="bg-gradient-to-br from-blue-700 via-indigo-700 to-purple-700 text-white py-24">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h1 class="text-6xl font-bold leading-tight mb-6">Shaping Future Leaders<br>Through AI & Innovation</h1>
+                <p class="text-2xl max-w-3xl mx-auto mb-10">An AI-enabled educational platform focused on entrepreneurial skills, holistic development, and cutting-edge learning.</p>
+                <button onclick="navigateTo('curriculum')" 
+                        class="bg-white text-blue-700 px-10 py-4 rounded-3xl text-xl font-semibold hover:bg-gray-100">
+                    Explore Curriculum →
+                </button>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="text-5xl font-bold text-blue-600">500+</div>
+                <p class="text-gray-600 mt-2">Students Enrolled</p>
+            </div>
+            <div class="text-center">
+                <div class="text-5xl font-bold text-blue-600">25+</div>
+                <p class="text-gray-600 mt-2">Expert Facilitators</p>
+            </div>
+            <div class="text-center">
+                <div class="text-5xl font-bold text-blue-600">98%</div>
+                <p class="text-gray-600 mt-2">Success Rate</p>
+            </div>
+            <div class="text-center">
+                <div class="text-5xl font-bold text-blue-600">12</div>
+                <p class="text-gray-600 mt-2">Countries Reached</p>
+            </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="max-w-7xl mx-auto px-6 py-16 bg-white">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-blue-600 font-semibold mb-3">OUR MISSION</h3>
+                    <h2 class="text-4xl font-bold mb-6">Empowering Minds with Innovation</h2>
+                    <p class="text-gray-600 text-lg">To provide world-class education that combines AI technology, entrepreneurial thinking, and holistic development.</p>
+                </div>
+                <div>
+                    <h3 class="text-blue-600 font-semibold mb-3">OUR VISION</h3>
+                    <h2 class="text-4xl font-bold mb-6">Creating Tomorrow's Leaders</h2>
+                    <p class="text-gray-600 text-lg">To be the leading AI-powered education platform that nurtures creativity, critical thinking, and ethical leadership.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="max-w-7xl mx-auto px-6 py-16 bg-gray-100">
+            <h2 class="text-4xl font-bold text-center mb-12">What Our Students Say</h2>
+            <div class="grid md:grid-cols-3 gap-8" id="testimonials"></div>
+        </div>
+    </section>
+
+    <!-- CURRICULUM SECTION -->
+    <section id="curriculum-section" class="section hidden max-w-7xl mx-auto px-6 py-16">
+        <h2 class="text-5xl font-bold text-center mb-4">Our Curriculum</h2>
+        <p class="text-center text-xl text-gray-600 mb-12">AI-Enabled • Entrepreneurial • Holistic</p>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-3xl shadow">
+                <h3 class="text-2xl font-semibold mb-4">AI & Technology</h3>
+                <p class="text-gray-600">Machine Learning, Robotics, Data Science, and AI Ethics</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow">
+                <h3 class="text-2xl font-semibold mb-4">Entrepreneurship</h3>
+                <p class="text-gray-600">Business Innovation, Startup Development, Leadership & Finance</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow">
+                <h3 class="text-2xl font-semibold mb-4">Holistic Development</h3>
+                <p class="text-gray-600">Emotional Intelligence, Critical Thinking, Communication Skills</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITATORS SECTION -->
+    <section id="facilitators-section" class="section hidden max-w-7xl mx-auto px-6 py-16">
+        <h2 class="text-5xl font-bold text-center mb-12">Our Expert Facilitators</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10" id="facilitators-list"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact-section" class="section hidden max-w-7xl mx-auto px-6 py-16">
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-8">Get In Touch</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-envelope text-2xl text-blue-600 mt-1"></i>
+                        <div>
+                            <p class="font-medium">Email</p>
+                            <p>info@rehanschool.net</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-phone text-2xl text-blue-600 mt-1"></i>
+                        <div>
+                            <p class="font-medium">Phone</p>
+                            <p>+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-location-dot text-2xl text-blue-600 mt-1"></i>
+                        <div>
+                            <p class="font-medium">Address</p>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <form id="contact-form" onsubmit="submitContact(event)" class="bg-white p-8 rounded-3xl shadow">
+                    <input type="text" id="name" placeholder="Your Name" required class="w-full mb-4 p-4 border rounded-2xl">
+                    <input type="email" id="email" placeholder="Your Email" required class="w-full mb-4 p-4 border rounded-2xl">
+                    <textarea id="message" placeholder="Your Message" rows="5" required class="w-full mb-6 p-4 border rounded-3xl"></textarea>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-2xl font-semibold">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enroll Modal -->
+    <div id="enroll-modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+        <div class="bg-white rounded-3xl p-10 max-w-md w-full mx-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Join RehanSchool?</h2>
+            <p class="mb-8 text-gray-600">Start your journey towards innovation and leadership today.</p>
+            <button onclick="enrollNow()" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-2xl font-semibold text-lg">Enroll Now</button>
+            <button onclick="closeEnrollModal()" class="mt-4 text-gray-500">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
